@@ -55,13 +55,16 @@ const Header = () => {
                 <a href="#init">Início</a>
               </li>
               <li>
-                <a href="#about-me">Sobre mim</a>
-              </li>
-              <li>
                 <a href="#projects">Projetos</a>
               </li>
               <li>
+                <a href="#experience">Experiência</a>
+              </li>
+              <li>
                 <a href="#skills">Habilidades</a>
+              </li>
+              <li>
+                <a href="#about-me">Sobre mim</a>
               </li>
               <li>
                 <a href="#contact">Contato</a>

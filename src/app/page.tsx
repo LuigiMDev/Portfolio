@@ -5,6 +5,7 @@ import HeroSection from "./components/Hero/HeroSection";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Contact from "./components/Contact/Contact";
+import Experience from "./components/Experience";
 
 export default function Home() {
   return (
@@ -13,9 +14,10 @@ export default function Home() {
       <Header />
       <main className="w-full max-w-[1410px] mx-auto">
         <HeroSection />
-        <AboutMe />
         <Projects />
+        <Experience />
         <Skills />
+        <AboutMe />
         <Contact />
       </main>
     </div>

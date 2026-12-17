@@ -9,7 +9,7 @@ const Contact = () => {
       id="contact"
       className="w-fit mx-auto px-3 lg:px-10 mb-10 scroll-mt-20"
     >
-      <h2 className="text-4xl md:text-5xl font-semibold mb-5 text-center">
+      <h2 className="text-3xl md:text-5xl font-semibold mb-5 text-center">
         Entre em <span className="text-purple-500">contato</span>
       </h2>
       <p className="mb-10 text-lg text-center max-w-5xl mx-auto">
