@@ -24,7 +24,7 @@ export const getProjects = async () => {
 
   if (!res.ok) {
     console.log("Ocorreu um erro ao buscar os projetos!");
-    return [];
+    return manualProjects;
   }
 
   const data = await res.json();

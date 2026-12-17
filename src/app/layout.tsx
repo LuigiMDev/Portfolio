@@ -11,7 +11,7 @@ const baseURL = process.env.NEXT_PUBLIC_BASE_URL || "https://localhost:3000"
 export const metadata: Metadata = {
   title: "Portfólio - Luigi Matheus",
   description:
-    "Explore os projetos, habilidades e experiências de Luigi Matheus — desenvolvedor fullstack especializado em React, Next.js, Node.js, TypeScript e tecnologias modernas da web.",
+    "Explore os projetos, habilidades e experiências de Luigi Matheus — desenvolvedor Full Stack com 2 anos de experiência em Next.js, React, TypeScript, Node.js, PostgreSQL e Google Cloud.",
   keywords: [
     "Luigi Matheus",
     "Desenvolvedor Fullstack",
@@ -23,6 +23,8 @@ export const metadata: Metadata = {
     "Desenvolvedor Web",
     "Frontend",
     "Backend",
+    "PostgreSQL",
+    "Google Cloud",
     "Programador"
   ],
   authors: [{ name: "Luigi Matheus", url: baseURL }],
@@ -31,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Portfólio - Luigi Matheus",
     description:
-      "Veja os projetos e habilidades de Luigi Matheus, desenvolvedor fullstack com experiência em aplicações web modernas.",
+      "Veja os projetos, a experiência e as habilidades de Luigi Matheus, desenvolvedor Full Stack com 2 anos de experiência.",
     url: "https://luigimdev.vercel.app",
     siteName: "Portfólio Luigi Matheus",
     images: [
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Portfólio - Luigi Matheus",
     description:
-      "Desenvolvedor fullstack apaixonado por React, Next.js e Node.js. Veja meus projetos e entre em contato!",
+      "Desenvolvedor Full Stack: Next.js, React, Node.js, PostgreSQL e Google Cloud. Veja meus projetos e entre em contato!",
     images: [`${baseURL}/og-image.png`],
   },
   robots: {

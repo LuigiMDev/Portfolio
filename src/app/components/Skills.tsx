@@ -9,13 +9,22 @@ import {
   RiReactjsFill,
   RiTailwindCssFill,
 } from "react-icons/ri";
-import { SiMysql, SiPrisma } from "react-icons/si";
+import {
+  SiClaude,
+  SiDocker,
+  SiExpress,
+  SiGithubactions,
+  SiGooglecloud,
+  SiJest,
+  SiMysql,
+  SiPrisma,
+} from "react-icons/si";
 
 const Skills = () => {
   return (
     <section id="skills" className="mb-10 scroll-mt-20">
-      <h2 className="text-4xl md:text-5xl font-semibold mb-10 text-center">Minhas <span className="text-purple-500">Habilidades</span></h2>
-      <div className="flex justify-center flex-wrap px-3 lg:px-10 text-white items-center gap-3">
+      <h2 className="text-3xl md:text-5xl font-semibold mb-10 text-center">Minhas <span className="text-purple-500">Habilidades</span></h2>
+      <div className="grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-9 justify-items-center max-w-5xl mx-auto px-3 lg:px-10 text-white items-center gap-x-3 gap-y-6">
         <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
           <RiHtml5Fill className="w-12 h-12 md:w-16 md:h-16" />
           <small className="font-semibold">HTML5</small>
@@ -51,6 +60,10 @@ const Skills = () => {
         </div>
 
         <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
+          <SiExpress className="w-12 h-12 md:w-16 md:h-16" />
+          <small className="font-semibold">Express</small>
+        </div>
+        <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
           <SiPrisma className="w-12 h-12 md:w-16 md:h-16" />
           <small className="font-semibold">PrismaORM</small>
         </div>
@@ -61,6 +74,26 @@ const Skills = () => {
         <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
           <BiLogoPostgresql className="w-12 h-12 md:w-16 md:h-16" />
           <small className="font-semibold">PostgreSQL</small>
+        </div>
+        <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
+          <SiDocker className="w-12 h-12 md:w-16 md:h-16" />
+          <small className="font-semibold">Docker</small>
+        </div>
+        <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
+          <SiGooglecloud className="w-12 h-12 md:w-16 md:h-16" />
+          <small className="font-semibold">Google Cloud</small>
+        </div>
+        <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
+          <SiGithubactions className="w-12 h-12 md:w-16 md:h-16" />
+          <small className="font-semibold">GitHub Actions</small>
+        </div>
+        <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
+          <SiJest className="w-12 h-12 md:w-16 md:h-16" />
+          <small className="font-semibold">Jest</small>
+        </div>
+        <div className="flex flex-col items-center hover:drop-shadow-[0_0_10px_rgba(147,51,234,1)] transition-all cursor-pointer duration-200">
+          <SiClaude className="w-12 h-12 md:w-16 md:h-16" />
+          <small className="font-semibold">Claude</small>
         </div>
       </div>
     </section>
